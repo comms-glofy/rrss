@@ -1,25 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-16T13:40:00.000Z",
-  "updatedBy": "",
+  "updatedAt": "2026-12-10T12:16:39.099Z",
+  "updatedBy": "comms-glofy",
   "posts": [
     {
       "id": "p01glofers",
       "title": "Glofers integrados en equipos globales",
-      "format": "Slider",
+      "format": "Reel",
       "status": "revision",
       "channels": [
         "ig",
         "li"
       ],
       "date": "",
-      "media": [],
+      "media": [
+        "https://drive.google.com/file/d/1lN5Z178mEoZZlQh5cuRLyBYDNwIjnlBn/view?usp=drivesdk https://drive.google.com/file/d/1mWhkS2jRMqD0p2D6kzdwBiXAvi1CofY_/view?usp=drivesdk"
+      ],
       "driveUrl": "",
-      "copyEs": "Nuestros Glofers residen en América Latina y están totalmente integrados en equipos de Estados Unidos, España, Canadá y Alemania, coordinando a diario los horarios de trabajo, los sprints y los objetivos con sus clientes.\nHacemos posible esa conexión, para que las empresas globales puedan crecer con talento de alto nivel procedente de América Latina y operar como un solo equipo.",
-      "copyEn": "Our Glofers are based in Latin America and are fully integrated into teams in the United States, Spain, Canada, and Germany, coordinating work schedules, sprints, and goals with their clients on a daily basis.\nWe make that connection possible, so that global companies can grow with senior talent from Latin America and operate as a single team.",
+      "copyEs": "Existe un momento de las entrevistas laborales que suele generar cierta controversia entre los reclutadores y los candidatos. \nSobre eso hablamos con parte de nuestro Equipo de Reclutamiento. En este video, te aconsejamos qué preguntar en una entrevista y cómo afrontar con éxito esta situación. ",
+      "copyEn": "There’s a moment during job interviews that often sparks some controversy between recruiters and candidates.\nWe discussed this with some members of our Recruitment Team. In this video, we’ll give you tips on what to ask during an interview and how to successfully handle this situation.",
       "note": "",
-      "updatedAt": "2026-11-16T13:39:00.000Z",
-      "createdAt": "2026-11-16T13:39:00.000Z"
+      "updatedAt": "2026-12-10T12:16:38.565Z",
+      "createdAt": "2026-11-16T13:39:00.000Z",
+      "copyTt": ""
     },
     {
       "id": "p02token",
