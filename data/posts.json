@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:16:55.794Z",
+  "updatedAt": "2026-12-10T12:19:34.419Z",
   "updatedBy": "comms-glofy",
   "posts": [
     {
@@ -23,24 +23,6 @@
       "updatedAt": "2026-12-10T12:16:55.317Z",
       "createdAt": "2026-11-16T13:39:00.000Z",
       "copyTt": ""
-    },
-    {
-      "id": "p02token",
-      "title": "Costo por token",
-      "format": "Reel",
-      "status": "revision",
-      "channels": [
-        "ig",
-        "li"
-      ],
-      "date": "",
-      "media": [],
-      "driveUrl": "",
-      "copyEs": "Antes, el debate giraba en torno al agua y la energía. Ahora se trata del costo por token.\n\nLa IA tiene un costo operativo, y la forma en que redactamos una instrucción determina a cuánto asciende ese costo. \nEsa es la conversación que se está dando en este momento dentro de los equipos y con nuestros clientes.\n\nDesde Glofy conectamos a las organizaciones con los profesionales de alto nivel que cuentan con una mirada global.\nglofy.co/jobs",
-      "copyEn": "Previously, the debate centered on water and energy. Now it’s about the cost per token.\n\nAI has an operational cost, and the way we phrase an instruction determines how much that cost amounts to.\nThat’s the conversation taking place right now within our teams and with our clients.\n\nAt Glofy, we connect organizations with top-tier professionals who have a global perspective.\nglofy.co/jobs",
-      "note": "",
-      "updatedAt": "2026-11-16T13:38:00.000Z",
-      "createdAt": "2026-11-16T13:38:00.000Z"
     },
     {
       "id": "p03welcomekit",
