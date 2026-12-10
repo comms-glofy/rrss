@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:22:08.024Z",
+  "updatedAt": "2026-12-10T12:27:25.688Z",
   "updatedBy": "comms-glofy",
   "posts": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "id": "p03welcomekit",
-      "title": "Welcome kit",
+      "title": "Hours spent",
       "format": "Animación",
       "status": "revision",
       "channels": [
@@ -34,13 +34,16 @@
         "li"
       ],
       "date": "",
-      "media": [],
+      "media": [
+        "https://drive.google.com/file/d/10OLbnSa2XtrKi2IaGTpfwwQtL4qST6xD/view?usp=drive_link"
+      ],
       "driveUrl": "",
-      "copyEs": "El welcome kit es solo la parte visible. Lo que viene con él es lo que define el puesto: colaborar con clientes globales, retos técnicos de alto nivel, un proceso de incorporación estructurado y colaboración en tiempo real con equipos de Estados Unidos y Europa.\n\nUnirse a Glofy significa formar parte de una organización profesional creada para integrar a talentos de Latinoamérica en equipos globales.",
-      "copyEn": "The welcome kit is the visible part. What comes with it is what defines the role: a portfolio of global clients, senior-level technical challenges, a structured onboarding process, and real-time collaboration with teams across the US and Europe.\n\nJoining Glofy means becoming part of a professional organization built to integrate senior LATAM talent into global teams.",
+      "copyEs": "¿El avance de la tecnología nos hace cada vez más dependientes de la inmediatez? 🧠✨\nEn Glofy, estamos alineados con las tendencias actuales de contratación y las dinámicas de acceso a la información de los talentos. \nDe esta forma, renovamos nuestros procesos para ofrecer contrataciones más ágiles que mejoren la experiencia de nuestros talentos y clientes.\n\nStart 2027 with us | glofy.co ",
+      "copyEn": "Is technological progress making us increasingly dependent on immediacy? 🧠✨\nAt Glofy, we stay in step with current hiring trends and the way talent accesses information.\nAs a result, we’re revamping our processes to offer more streamlined hiring that enhances the experience for both our talent and our clients.\n\nStart 2027 with us | glofy.co\n\nJoining Glofy means becoming part of a professional organization built to integrate senior LATAM talent into global teams.",
       "note": "",
-      "updatedAt": "2026-11-16T13:37:00.000Z",
-      "createdAt": "2026-11-16T13:37:00.000Z"
+      "updatedAt": "2026-12-10T12:27:25.167Z",
+      "createdAt": "2026-11-16T13:37:00.000Z",
+      "copyTt": ""
     },
     {
       "id": "p04jobschecker",
